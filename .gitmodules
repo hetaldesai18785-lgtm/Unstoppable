@@ -1,3 +1,288 @@
 [submodule "libraries/swr"]
 	path = libraries/swr
 	url = https://github.com/vercel/swr.git
+[submodule "design-creativity-ui-ux/ui-ux-design/ui-ux-pro-max-skill"]
+	path = design-creativity-ui-ux/ui-ux-design/ui-ux-pro-max-skill
+	url = https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+[submodule "design-creativity-ui-ux/ui-ux-design/design-resources-for-developers"]
+	path = design-creativity-ui-ux/ui-ux-design/design-resources-for-developers
+	url = https://github.com/bradtraversy/design-resources-for-developers
+[submodule "design-creativity-ui-ux/ui-ux-design/daisyui"]
+	path = design-creativity-ui-ux/ui-ux-design/daisyui
+	url = https://github.com/saadeghi/daisyui
+[submodule "design-creativity-ui-ux/ui-ux-design/vuetify"]
+	path = design-creativity-ui-ux/ui-ux-design/vuetify
+	url = https://github.com/vuetifyjs/vuetify
+[submodule "design-creativity-ui-ux/ui-ux-design/Awesome-Design-Tools"]
+	path = design-creativity-ui-ux/ui-ux-design/Awesome-Design-Tools
+	url = https://github.com/goabstract/Awesome-Design-Tools
+[submodule "design-creativity-ui-ux/ui-ux-design/lucide"]
+	path = design-creativity-ui-ux/ui-ux-design/lucide
+	url = https://github.com/lucide-icons/lucide
+[submodule "design-creativity-ui-ux/ui-ux-design/iview"]
+	path = design-creativity-ui-ux/ui-ux-design/iview
+	url = https://github.com/iview/iview
+[submodule "design-creativity-ui-ux/ui-ux-design/dracula-theme"]
+	path = design-creativity-ui-ux/ui-ux-design/dracula-theme
+	url = https://github.com/dracula/dracula-theme
+[submodule "design-creativity-ui-ux/ui-ux-design/ant-design-vue"]
+	path = design-creativity-ui-ux/ui-ux-design/ant-design-vue
+	url = https://github.com/vueComponent/ant-design-vue
+[submodule "design-creativity-ui-ux/ui-ux-design/CustomTkinter"]
+	path = design-creativity-ui-ux/ui-ux-design/CustomTkinter
+	url = https://github.com/TomSchimansky/CustomTkinter
+[submodule "design-creativity-ui-ux/ui-ux-design/trianglify"]
+	path = design-creativity-ui-ux/ui-ux-design/trianglify
+	url = https://github.com/qrohlf/trianglify
+[submodule "design-creativity-ui-ux/ui-ux-design/pencil"]
+	path = design-creativity-ui-ux/ui-ux-design/pencil
+	url = https://github.com/evolus/pencil
+[submodule "design-creativity-ui-ux/ui-ux-design/rough-notation"]
+	path = design-creativity-ui-ux/ui-ux-design/rough-notation
+	url = https://github.com/rough-stuff/rough-notation
+[submodule "design-creativity-ui-ux/ui-ux-design/Lyricify-App"]
+	path = design-creativity-ui-ux/ui-ux-design/Lyricify-App
+	url = https://github.com/WXRIW/Lyricify-App
+[submodule "design-creativity-ui-ux/ui-ux-design/QWidgetDemo"]
+	path = design-creativity-ui-ux/ui-ux-design/QWidgetDemo
+	url = https://github.com/feiyangqingyun/QWidgetDemo
+[submodule "design-creativity-ui-ux/ui-ux-design/randomColor"]
+	path = design-creativity-ui-ux/ui-ux-design/randomColor
+	url = https://github.com/davidmerfield/randomColor
+[submodule "design-creativity-ui-ux/ui-ux-design/oat"]
+	path = design-creativity-ui-ux/ui-ux-design/oat
+	url = https://github.com/knadh/oat
+[submodule "design-creativity-ui-ux/ui-ux-design/raygui"]
+	path = design-creativity-ui-ux/ui-ux-design/raygui
+	url = https://github.com/raysan5/raygui
+[submodule "design-creativity-ui-ux/ui-ux-design/liquid-glass-react"]
+	path = design-creativity-ui-ux/ui-ux-design/liquid-glass-react
+	url = https://github.com/rdev/liquid-glass-react
+[submodule "design-creativity-ui-ux/ui-ux-design/wux-weapp"]
+	path = design-creativity-ui-ux/ui-ux-design/wux-weapp
+	url = https://github.com/wux-weapp/wux-weapp
+[submodule "design-creativity-ui-ux/ui-ux-design/taro-ui"]
+	path = design-creativity-ui-ux/ui-ux-design/taro-ui
+	url = https://github.com/jd-opensource/taro-ui
+[submodule "design-creativity-ui-ux/ui-ux-design/animal-island-ui"]
+	path = design-creativity-ui-ux/ui-ux-design/animal-island-ui
+	url = https://github.com/guokaigdg/animal-island-ui
+[submodule "design-creativity-ui-ux/ui-ux-design/Cashew"]
+	path = design-creativity-ui-ux/ui-ux-design/Cashew
+	url = https://github.com/jameskokoska/Cashew
+[submodule "design-creativity-ui-ux/ui-ux-design/css"]
+	path = design-creativity-ui-ux/ui-ux-design/css
+	url = https://github.com/hakimel/css
+[submodule "design-creativity-ui-ux/ui-ux-design/transitions.dev"]
+	path = design-creativity-ui-ux/ui-ux-design/transitions.dev
+	url = https://github.com/Jakubantalik/transitions.dev
+[submodule "design-creativity-ui-ux/ui-ux-design/baoyu-design"]
+	path = design-creativity-ui-ux/ui-ux-design/baoyu-design
+	url = https://github.com/JimLiu/baoyu-design
+[submodule "design-creativity-ui-ux/ui-ux-design/ui-element-samples"]
+	path = design-creativity-ui-ux/ui-ux-design/ui-element-samples
+	url = https://github.com/GoogleChromeLabs/ui-element-samples
+[submodule "design-creativity-ui-ux/ui-ux-design/taiga-ui"]
+	path = design-creativity-ui-ux/ui-ux-design/taiga-ui
+	url = https://github.com/taiga-family/taiga-ui
+[submodule "design-creativity-ui-ux/ui-ux-design/anti-slop"]
+	path = design-creativity-ui-ux/ui-ux-design/anti-slop
+	url = https://github.com/miqdadbadjuber/anti-slop
+[submodule "design-creativity-ui-ux/ui-ux-design/Modern_GUI_PyDracula_PySide6_or_PyQt6"]
+	path = design-creativity-ui-ux/ui-ux-design/Modern_GUI_PyDracula_PySide6_or_PyQt6
+	url = https://github.com/Wanderson-Magalhaes/Modern_GUI_PyDracula_PySide6_or_PyQt6
+[submodule "design-creativity-ui-ux/ui-ux-design/Nordic"]
+	path = design-creativity-ui-ux/ui-ux-design/Nordic
+	url = https://github.com/EliverLara/Nordic
+[submodule "design-creativity-ui-ux/ui-ux-design/ViewUI"]
+	path = design-creativity-ui-ux/ui-ux-design/ViewUI
+	url = https://github.com/view-design/ViewUI
+[submodule "design-creativity-ui-ux/ui-ux-design/vim"]
+	path = design-creativity-ui-ux/ui-ux-design/vim
+	url = https://github.com/nordtheme/vim
+[submodule "design-creativity-ui-ux/ui-ux-design/dex-ui"]
+	path = design-creativity-ui-ux/ui-ux-design/dex-ui
+	url = https://github.com/seenaburns/dex-ui
+[submodule "design-creativity-ui-ux/ui-ux-design/7.css"]
+	path = design-creativity-ui-ux/ui-ux-design/7.css
+	url = https://github.com/khang-nd/7.css
+[submodule "design-creativity-ui-ux/ui-ux-design/ReaLTaiizor"]
+	path = design-creativity-ui-ux/ui-ux-design/ReaLTaiizor
+	url = https://github.com/Taiizor/ReaLTaiizor
+[submodule "design-creativity-ui-ux/ui-ux-design/PageTransitions"]
+	path = design-creativity-ui-ux/ui-ux-design/PageTransitions
+	url = https://github.com/codrops/PageTransitions
+[submodule "design-creativity-ui-ux/ui-ux-design/ui-ux-designer-roadmap"]
+	path = design-creativity-ui-ux/ui-ux-design/ui-ux-designer-roadmap
+	url = https://github.com/togiberlin/ui-ux-designer-roadmap
+[submodule "design-creativity-ui-ux/ui-ux-design/vue-beauty"]
+	path = design-creativity-ui-ux/ui-ux-design/vue-beauty
+	url = https://github.com/FE-Driver/vue-beauty
+[submodule "design-creativity-ui-ux/ui-ux-design/appllama-skills"]
+	path = design-creativity-ui-ux/ui-ux-design/appllama-skills
+	url = https://github.com/Appllama/appllama-skills
+[submodule "design-creativity-ui-ux/ui-ux-design/design-dna"]
+	path = design-creativity-ui-ux/ui-ux-design/design-dna
+	url = https://github.com/zanwei/design-dna
+[submodule "design-creativity-ui-ux/ui-ux-design/seoul256.vim"]
+	path = design-creativity-ui-ux/ui-ux-design/seoul256.vim
+	url = https://github.com/junegunn/seoul256.vim
+[submodule "design-creativity-ui-ux/ui-ux-design/scale"]
+	path = design-creativity-ui-ux/ui-ux-design/scale
+	url = https://github.com/hihayk/scale
+[submodule "design-creativity-ui-ux/ui-ux-design/fes.js"]
+	path = design-creativity-ui-ux/ui-ux-design/fes.js
+	url = https://github.com/WeBankFinTech/fes.js
+[submodule "design-creativity-ui-ux/ui-ux-design/PermissionsSwiftUI"]
+	path = design-creativity-ui-ux/ui-ux-design/PermissionsSwiftUI
+	url = https://github.com/jevonmao/PermissionsSwiftUI
+[submodule "design-creativity-ui-ux/ui-ux-design/Animocons"]
+	path = design-creativity-ui-ux/ui-ux-design/Animocons
+	url = https://github.com/codrops/Animocons
+[submodule "design-creativity-ui-ux/ui-ux-design/Myne"]
+	path = design-creativity-ui-ux/ui-ux-design/Myne
+	url = https://github.com/Pool-Of-Tears/Myne
+[submodule "design-creativity-ui-ux/ui-ux-design/ui-ux"]
+	path = design-creativity-ui-ux/ui-ux-design/ui-ux
+	url = https://github.com/hendurhance/ui-ux
+[submodule "design-creativity-ui-ux/ui-ux-design/BIGTREETECH-TouchScreenFirmware"]
+	path = design-creativity-ui-ux/ui-ux-design/BIGTREETECH-TouchScreenFirmware
+	url = https://github.com/bigtreetech/BIGTREETECH-TouchScreenFirmware
+[submodule "design-creativity-ui-ux/ui-ux-design/Zen-Nebula"]
+	path = design-creativity-ui-ux/ui-ux-design/Zen-Nebula
+	url = https://github.com/JustAdumbPrsn/Zen-Nebula
+[submodule "design-creativity-ui-ux/ui-ux-design/Release"]
+	path = design-creativity-ui-ux/ui-ux-design/Release
+	url = https://github.com/vczh-libraries/Release
+[submodule "design-creativity-ui-ux/ui-ux-design/Home-Assistant-Mobile-First"]
+	path = design-creativity-ui-ux/ui-ux-design/Home-Assistant-Mobile-First
+	url = https://github.com/Clooos/Home-Assistant-Mobile-First
+[submodule "design-creativity-ui-ux/ui-ux-design/seraui"]
+	path = design-creativity-ui-ux/ui-ux-design/seraui
+	url = https://github.com/seraui/seraui
+[submodule "design-creativity-ui-ux/ui-ux-design/PyQt-SiliconUI"]
+	path = design-creativity-ui-ux/ui-ux-design/PyQt-SiliconUI
+	url = https://github.com/ChinaIceF/PyQt-SiliconUI
+[submodule "design-creativity-ui-ux/ui-ux-design/hugeicons"]
+	path = design-creativity-ui-ux/ui-ux-design/hugeicons
+	url = https://github.com/hugeicons/hugeicons
+[submodule "design-creativity-ui-ux/ui-ux-design/dashboard-design-skill"]
+	path = design-creativity-ui-ux/ui-ux-design/dashboard-design-skill
+	url = https://github.com/abdiraimov-otabek/dashboard-design-skill
+[submodule "design-creativity-ui-ux/ui-ux-design/Rise-Media-Player"]
+	path = design-creativity-ui-ux/ui-ux-design/Rise-Media-Player
+	url = https://github.com/raynedotstudio/Rise-Media-Player
+[submodule "design-creativity-ui-ux/ui-ux-design/open-design-agent-kit"]
+	path = design-creativity-ui-ux/ui-ux-design/open-design-agent-kit
+	url = https://github.com/feimacode/open-design-agent-kit
+[submodule "design-creativity-ui-ux/ui-ux-design/android"]
+	path = design-creativity-ui-ux/ui-ux-design/android
+	url = https://github.com/JetBrains/android
+[submodule "design-creativity-ui-ux/ui-ux-design/maliang"]
+	path = design-creativity-ui-ux/ui-ux-design/maliang
+	url = https://github.com/Xiaokang2022/maliang
+[submodule "design-creativity-ui-ux/ui-ux-design/superdesign-skill"]
+	path = design-creativity-ui-ux/ui-ux-design/superdesign-skill
+	url = https://github.com/superdesigndev/superdesign-skill
+[submodule "design-creativity-ui-ux/ui-ux-design/react-daisyui"]
+	path = design-creativity-ui-ux/ui-ux-design/react-daisyui
+	url = https://github.com/daisyui/react-daisyui
+[submodule "design-creativity-ui-ux/ui-ux-design/styleseed"]
+	path = design-creativity-ui-ux/ui-ux-design/styleseed
+	url = https://github.com/bitjaru/styleseed
+[submodule "design-creativity-ui-ux/ui-ux-design/awesome-ai-tools-for-ui"]
+	path = design-creativity-ui-ux/ui-ux-design/awesome-ai-tools-for-ui
+	url = https://github.com/maxbogo/awesome-ai-tools-for-ui
+[submodule "design-creativity-ui-ux/ui-ux-design/yamada-ui"]
+	path = design-creativity-ui-ux/ui-ux-design/yamada-ui
+	url = https://github.com/yamada-ui/yamada-ui
+[submodule "design-creativity-ui-ux/ui-ux-design/MMLayershots"]
+	path = design-creativity-ui-ux/ui-ux-design/MMLayershots
+	url = https://github.com/vpdn/MMLayershots
+[submodule "design-creativity-ui-ux/ui-ux-design/nice-color-palettes"]
+	path = design-creativity-ui-ux/ui-ux-design/nice-color-palettes
+	url = https://github.com/Experience-Monks/nice-color-palettes
+[submodule "design-creativity-ui-ux/ui-ux-design/shineout"]
+	path = design-creativity-ui-ux/ui-ux-design/shineout
+	url = https://github.com/sheinsight/shineout
+[submodule "design-creativity-ui-ux/ui-ux-design/antialgorithm"]
+	path = design-creativity-ui-ux/ui-ux-design/antialgorithm
+	url = https://github.com/mankidev/antialgorithm
+[submodule "design-creativity-ui-ux/ui-ux-design/meshery.io"]
+	path = design-creativity-ui-ux/ui-ux-design/meshery.io
+	url = https://github.com/meshery/meshery.io
+[submodule "design-creativity-ui-ux/ui-ux-design/pyTermTk"]
+	path = design-creativity-ui-ux/ui-ux-design/pyTermTk
+	url = https://github.com/ceccopierangiolieugenio/pyTermTk
+[submodule "design-creativity-ui-ux/ui-ux-design/stylekit"]
+	path = design-creativity-ui-ux/ui-ux-design/stylekit
+	url = https://github.com/AnxForever/stylekit
+[submodule "design-creativity-ui-ux/ui-ux-design/350-layout-compositions"]
+	path = design-creativity-ui-ux/ui-ux-design/350-layout-compositions
+	url = https://github.com/nevertoday/350-layout-compositions
+[submodule "design-creativity-ui-ux/ui-ux-design/opensourceui"]
+	path = design-creativity-ui-ux/ui-ux-design/opensourceui
+	url = https://github.com/bidyut10/opensourceui
+[submodule "design-creativity-ui-ux/ui-ux-design/dsh-mobile"]
+	path = design-creativity-ui-ux/ui-ux-design/dsh-mobile
+	url = https://github.com/Clarklevis1995/dsh-mobile
+[submodule "design-creativity-ui-ux/ui-ux-design/youku-sdk-tool-woodpecker"]
+	path = design-creativity-ui-ux/ui-ux-design/youku-sdk-tool-woodpecker
+	url = https://github.com/alibaba/youku-sdk-tool-woodpecker
+[submodule "design-creativity-ui-ux/ui-ux-design/dimensions"]
+	path = design-creativity-ui-ux/ui-ux-design/dimensions
+	url = https://github.com/mrflix/dimensions
+[submodule "design-creativity-ui-ux/ui-ux-design/uilang"]
+	path = design-creativity-ui-ux/ui-ux-design/uilang
+	url = https://github.com/bendc/uilang
+[submodule "design-creativity-ui-ux/ui-ux-design/flutterfx_widgets"]
+	path = design-creativity-ui-ux/ui-ux-design/flutterfx_widgets
+	url = https://github.com/flutterfx/flutterfx_widgets
+[submodule "design-creativity-ui-ux/ui-ux-design/streamlit-option-menu"]
+	path = design-creativity-ui-ux/ui-ux-design/streamlit-option-menu
+	url = https://github.com/victoryhb/streamlit-option-menu
+[submodule "design-creativity-ui-ux/ui-ux-design/claude-directory"]
+	path = design-creativity-ui-ux/ui-ux-design/claude-directory
+	url = https://github.com/pulkitxm/claude-directory
+[submodule "design-creativity-ui-ux/ui-ux-design/qiaomu-design"]
+	path = design-creativity-ui-ux/ui-ux-design/qiaomu-design
+	url = https://github.com/joeseesun/qiaomu-design
+[submodule "design-creativity-ui-ux/ui-ux-design/ui"]
+	path = design-creativity-ui-ux/ui-ux-design/ui
+	url = https://github.com/bladewindui/ui
+[submodule "design-creativity-ui-ux/ui-ux-design/liquidglass"]
+	path = design-creativity-ui-ux/ui-ux-design/liquidglass
+	url = https://github.com/ybouane/liquidglass
+[submodule "design-creativity-ui-ux/ui-ux-design/HextaUI"]
+	path = design-creativity-ui-ux/ui-ux-design/HextaUI
+	url = https://github.com/preetsuthar17/HextaUI
+[submodule "design-creativity-ui-ux/ui-ux-design/functional-ui-kit"]
+	path = design-creativity-ui-ux/ui-ux-design/functional-ui-kit
+	url = https://github.com/alexyakir/functional-ui-kit
+[submodule "design-creativity-ui-ux/ui-ux-design/agent-skills"]
+	path = design-creativity-ui-ux/ui-ux-design/agent-skills
+	url = https://github.com/sleekdotdesign/agent-skills
+[submodule "design-creativity-ui-ux/ui-ux-design/BadUI"]
+	path = design-creativity-ui-ux/ui-ux-design/BadUI
+	url = https://github.com/GoulartNogueira/BadUI
+[submodule "design-creativity-ui-ux/ui-ux-design/GTK4PythonTutorial"]
+	path = design-creativity-ui-ux/ui-ux-design/GTK4PythonTutorial
+	url = https://github.com/Taiko2k/GTK4PythonTutorial
+[submodule "design-creativity-ui-ux/ui-ux-design/awesome_computer_science"]
+	path = design-creativity-ui-ux/ui-ux-design/awesome_computer_science
+	url = https://github.com/apeman/awesome_computer_science
+[submodule "design-creativity-ui-ux/ui-ux-design/react-windows-ui"]
+	path = design-creativity-ui-ux/ui-ux-design/react-windows-ui
+	url = https://github.com/virtualvivek/react-windows-ui
+[submodule "design-creativity-ui-ux/ui-ux-design/flutter-design-challenges"]
+	path = design-creativity-ui-ux/ui-ux-design/flutter-design-challenges
+	url = https://github.com/mkobuolys/flutter-design-challenges
+[submodule "design-creativity-ui-ux/ui-ux-design/unity-ui-toolkit-design-system"]
+	path = design-creativity-ui-ux/ui-ux-design/unity-ui-toolkit-design-system
+	url = https://github.com/sinanata/unity-ui-toolkit-design-system
+[submodule "design-creativity-ui-ux/ui-ux-design/draw-ui"]
+	path = design-creativity-ui-ux/ui-ux-design/draw-ui
+	url = https://github.com/oil-oil/draw-ui
+[submodule "design-creativity-ui-ux/ui-ux-design/refactoring-ui-skill"]
+	path = design-creativity-ui-ux/ui-ux-design/refactoring-ui-skill
+	url = https://github.com/edisonmbli/refactoring-ui-skill
